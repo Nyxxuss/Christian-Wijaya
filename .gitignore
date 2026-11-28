@@ -1,0 +1,19 @@
+# File desain mentah (Figma)
+*.fig
+Christian Wijaya.fig
+
+# File sistem operasi Windows & macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Folder & file sementara editor (VS Code, dll.)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# File log & cache sementara
+*.log
+*.tmp
